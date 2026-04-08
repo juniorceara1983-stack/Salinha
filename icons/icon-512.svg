@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="bg512" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#667eea"/>
+      <stop offset="100%" stop-color="#764ba2"/>
+    </linearGradient>
+  </defs>
+  <!-- Background with rounded corners -->
+  <rect width="192" height="192" rx="40" fill="url(#bg512)"/>
+  <!-- 5-pointed star centered at 96,85, outer r=64, inner r=26 -->
+  <polygon points="96,21 111,64 158,64 121,93 134,136 96,110 58,136 71,93 34,64 81,64"
+           fill="#FFD700" stroke="#FF6B35" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Star face: eyes -->
+  <circle cx="83" cy="87" r="5" fill="#7b3f00"/>
+  <circle cx="109" cy="87" r="5" fill="#7b3f00"/>
+  <!-- Star face: smile -->
+  <path d="M79 103 Q96 117 113 103" stroke="#7b3f00" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- Decorative dots (colorful) -->
+  <circle cx="24"  cy="28"  r="7" fill="#fd79a8" opacity="0.85"/>
+  <circle cx="168" cy="24"  r="5" fill="#2ecc71" opacity="0.85"/>
+  <circle cx="174" cy="158" r="6" fill="#f39c12" opacity="0.85"/>
+  <circle cx="18"  cy="162" r="8" fill="#3498db" opacity="0.85"/>
+  <!-- "TB" label at bottom -->
+  <text x="96" y="177" text-anchor="middle" font-family="Arial,Helvetica,sans-serif"
+        font-size="22" font-weight="bold" fill="white" opacity="0.88">TB</text>
+</svg>
